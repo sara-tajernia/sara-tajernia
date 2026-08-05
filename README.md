@@ -38,21 +38,21 @@
 
 ## 👩‍💻 About Me
 
-I am an **MSc student in Artificial Intelligence at the University of Bologna**, with professional and research experience in computer vision, machine learning, retrieval-augmented generation, multimodal systems, and offline reinforcement learning.
+I am an **MSc student in Artificial Intelligence at the University of Bologna**, interested in computer vision, machine learning, multimodal artificial intelligence, retrieval-augmented generation, and offline reinforcement learning.
 
-My work focuses on transforming machine-learning research into practical systems, particularly in areas involving real-time perception, visual understanding, intelligent information retrieval, and sequential decision-making.
+I enjoy developing practical intelligent systems that combine visual understanding, deep learning, information retrieval, and sequential decision-making.
 
 * 🎓 MSc in Artificial Intelligence at the **University of Bologna**
 * 🏆 First-semester GPA: **30/30**
 * 👁️ Interested in computer vision and real-time perception
 * 🧠 Exploring multimodal AI, foundation models, and RAG systems
-* 🤖 Researching offline reinforcement learning and Decision Transformers
-* 🛠️ Experienced in developing practical AI and deep-learning pipelines
+* 🤖 Interested in offline reinforcement learning and Decision Transformers
+* 🛠️ Building practical machine-learning and deep-learning systems
 * 🌍 Based in Bologna, Italy
 
 ---
 
-## 🔬 Professional and Research Focus
+## 🔬 Areas of Interest
 
 <table>
   <tr>
@@ -131,151 +131,6 @@ My work focuses on transforming machine-learning research into practical systems
 
 ---
 
-## 💼 Experience and Research
-
-### AI Developer — Barsa Novin Ray Company
-
-**April 2025 – October 2025**
-
-* Developed AI pipelines using vision-language and foundation models.
-* Worked on retrieval-augmented generation and semantic-retrieval systems.
-* Processed and integrated visual and textual data in multimodal applications.
-* Contributed to practical AI solutions based on modern generative models.
-
-### Decision Transformer Research — Amirkabir University of Technology
-
-**August 2023 – 2024**
-
-* Studied offline reinforcement learning using Decision Transformer architectures.
-* Investigated sequential decision-making using transformer-based models.
-* Analyzed optimization strategies and compared them with traditional reinforcement-learning baselines.
-* Explored the relationship between trajectory modeling and policy performance.
-
-### Vision-Based Drone Control Using Hand Gestures — Amirkabir University of Technology
-
-**May 2023 – May 2024**
-
-* Built a real-time hand-gesture perception prototype using OpenCV and MediaPipe.
-* Designed and trained a PyTorch convolutional neural network for gesture classification.
-* Connected visual predictions to drone-control commands.
-* Worked on real-time preprocessing, recognition, and response.
-* Supervised by **Prof. Mehdi Javanmardi**.
-
-### Machine Learning and Data Science Developer — Farazpardazan Company
-
-**June 2021 – March 2022**
-
-* Worked on GAN-based lip-synchronization systems using TensorFlow.
-* Investigated deep-learning approaches for video super-resolution.
-* Contributed to video-processing and generative deep-learning experiments.
-
----
-
-## 🚀 Selected Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/sara-tajernia/hand-gesture-control_drone">
-          Vision-Based Drone Control
-        </a>
-      </h3>
-      <p>
-        A real-time hand-gesture recognition system for controlling a drone using computer vision and neural networks.
-      </p>
-      <p>
-        <strong>Technologies:</strong> Python, PyTorch, OpenCV, MediaPipe
-      </p>
-      <a href="https://www.aparat.com/v/chgtnhm">
-        <img src="https://img.shields.io/badge/Watch-Demo_Video-EF2D5E?style=flat-square&logo=youtube&logoColor=white" alt="Demo video"/>
-      </a>
-      <a href="https://github.com/sara-tajernia/hand-gesture-control_drone">
-        <img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/sara-tajernia/Bioinformatics">
-          Bioinformatics
-        </a>
-      </h3>
-      <p>
-        Sequence-alignment implementations for multiple and protein sequences, including an A* algorithm and block optimization.
-      </p>
-      <p>
-        <strong>Topics:</strong> A* Search, Sequence Alignment, Optimization
-      </p>
-      <a href="https://github.com/sara-tajernia/Bioinformatics">
-        <img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/sara-tajernia/CI_NeuroevolutionGame">
-          CI Neuroevolution Game
-        </a>
-      </h3>
-      <p>
-        Evolutionary design, training, and optimization of neural networks for improving game-playing behavior.
-      </p>
-      <p>
-        <strong>Topics:</strong> Neuroevolution, Neural Networks, Optimization
-      </p>
-      <a href="https://github.com/sara-tajernia/CI_NeuroevolutionGame">
-        <img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/sara-tajernia/Fuzzy-Controller">
-          Fuzzy Controller
-        </a>
-      </h3>
-      <p>
-        A fuzzy-control system designed to solve the inverted-pendulum control problem.
-      </p>
-      <p>
-        <strong>Topics:</strong> Fuzzy Logic, Control Systems, Inverted Pendulum
-      </p>
-      <a href="https://github.com/sara-tajernia/Fuzzy-Controller">
-        <img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/sara-tajernia/NLP">
-          NLP Sentiment Classification
-        </a>
-      </h3>
-      <p>
-        Interactive unigram- and bigram-based classification of positive and negative movie reviews.
-      </p>
-      <p>
-        <strong>Topics:</strong> NLP, Sentiment Analysis, Text Classification
-      </p>
-      <a href="https://github.com/sara-tajernia/NLP">
-        <img src="https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>More Projects</h3>
-      <p>
-        Explore my GitHub repositories for additional work in artificial intelligence, machine learning, computer vision, algorithms, and intelligent systems.
-      </p>
-      <a href="https://github.com/sara-tajernia?tab=repositories">
-        <img src="https://img.shields.io/badge/Explore-All_Repositories-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🎓 Education
 
 ### University of Bologna
@@ -283,7 +138,8 @@ My work focuses on transforming machine-learning research into practical systems
 **MSc in Artificial Intelligence**
 September 2025 – Present
 
-* Focus areas: artificial intelligence, computer vision, machine learning, multimodal systems, and reinforcement learning
+* First-semester GPA: **30/30**
+* Areas of study: artificial intelligence, computer vision, machine learning, multimodal systems, and reinforcement learning
 
 ### Amirkabir University of Technology
 
@@ -292,18 +148,6 @@ September 2019 – 2024
 
 * Overall GPA: **3.36/4**
 * Final-year GPA: **3.9/4**
-
----
-
-## 👩‍🏫 Teaching Assistance
-
-| Course                               | Instructor                                             |      Period |
-| ------------------------------------ | ------------------------------------------------------ | ----------: |
-| Algorithm Design and Data Structures | Prof. Alireza Bagheri and Prof. Sajad Shirali Shahreza |   2022–2023 |
-| Microprocessors                      | Prof. Hamed Farbeh                                     |   2022–2024 |
-| Embedded Systems                     | Prof. Hamed Farbeh                                     |   2022–2024 |
-| Real-Time Systems                    | Prof. Hamed Farbeh                                     |   2022–2024 |
-| Cloud Computing                      | Prof. Ahmad Javadi                                     | Spring 2024 |
 
 ---
 
@@ -357,7 +201,7 @@ September 2019 – 2024
 </p>
 
 <p align="center">
-  <em>Open to research collaborations, AI projects, and opportunities in computer vision, machine learning, and multimodal artificial intelligence.</em>
+  <em>Open to opportunities and collaborations in computer vision, machine learning, multimodal artificial intelligence, and intelligent systems.</em>
 </p>
 
 <p align="center">
