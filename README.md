@@ -43,7 +43,6 @@ I am an **MSc student in Artificial Intelligence at the University of Bologna**,
 I enjoy developing practical intelligent systems that combine visual understanding, deep learning, information retrieval, and sequential decision-making.
 
 * 🎓 MSc in Artificial Intelligence at the **University of Bologna**
-* 🏆 First-semester GPA: **30/30**
 * 👁️ Interested in computer vision and real-time perception
 * 🧠 Exploring multimodal AI, foundation models, and RAG systems
 * 🤖 Interested in offline reinforcement learning and Decision Transformers
