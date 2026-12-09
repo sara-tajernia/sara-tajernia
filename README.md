@@ -16,14 +16,14 @@
   <a href="https://github.com/sara-tajernia/cv">
     <img src="https://img.shields.io/badge/CV-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="CV repository"/>
   </a>
-  <a href="mailto:tajernia.sara@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:sara.tajernia@studio.unibo.it">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8A2BE2&center=true&vCenter=true&width=800&lines=MSc+Artificial+Intelligence+Student;Computer+Vision+and+Multimodal+AI;Retrieval-Augmented+Generation;Offline+Reinforcement+Learning;Building+Practical+Intelligent+Systems"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8A2BE2&center=true&vCenter=true&width=800&lines=MSc+Artificial+Intelligence+Student+%40+UniBo;Computer+Vision+and+Real-time+Perception;RAG+and+LLM+Applications;Multimodal+AI;Building+Practical+Intelligent+Systems"
     alt="Animated introduction"
   />
 </p>
@@ -38,16 +38,40 @@
 
 ## 👩‍💻 About Me
 
-I am an **MSc student in Artificial Intelligence at the University of Bologna**, interested in computer vision, machine learning, multimodal artificial intelligence, retrieval-augmented generation, and offline reinforcement learning.
+I'm an AI developer and an **MSc student in Artificial Intelligence at the University of Bologna**, currently in my third semester. Most of my work sits where computer vision meets practical systems: real-time perception, RAG pipelines and LLM applications, and multimodal models that handle both images and text.
 
-I enjoy developing practical intelligent systems that combine visual understanding, deep learning, information retrieval, and sequential decision-making.
+Before moving to Italy I worked on retrieval and LLM systems at Barsa Novin Ray, built a hand-gesture drone controller for my bachelor's project, and worked on GAN-based lip-sync and video super-resolution at Farazpardazan.
 
-* 🎓 MSc in Artificial Intelligence at the **University of Bologna**
-* 👁️ Interested in computer vision and real-time perception
-* 🧠 Exploring multimodal AI, foundation models, and RAG systems
-* 🤖 Interested in offline reinforcement learning and Decision Transformers
-* 🛠️ Building practical machine-learning and deep-learning systems
-* 🌍 Based in Bologna, Italy
+* 🎓 MSc in Artificial Intelligence, **University of Bologna** (2025 – present)
+* 👁️ Computer vision: real-time pipelines, classical CV and deep learning
+* 🔎 RAG, hybrid search and LLM fine-tuning
+* 🤖 Interested in robotics, vision-language models and offline RL
+* 🌍 Based in Bologna, Italy · looking for internships and thesis opportunities in CV / ML
+
+---
+
+## 💼 Experience
+
+| Role | Where | When | What I did |
+|------|-------|------|------------|
+| **AI Developer** | [Barsa Novin Ray](https://barsasoft.com/barsa-system-builder/ai), Tehran | Apr 2025 – Oct 2025 | Document ingestion and embedding pipelines; hybrid search with BM25 + FAISS; a multimodal chatbot integrating several LLMs (ChatGPT, DeepSeek, Llama, Gemini) for PDFs and images; LLM fine-tuning; Streamlit interfaces |
+| **Research project** | Amirkabir University (Prof. Mehdi Javanmardi) | May 2023 – May 2024 | [Vision-based drone control with hand gestures](https://github.com/sara-tajernia/hand-gesture-control_drone): OpenCV + MediaPipe landmarks, a CNN in PyTorch, real-time control of a DJI Tello |
+| **Research** | Amirkabir University | Aug 2023 – 2024 | Offline reinforcement learning with Decision Transformers |
+| **ML & Data Science Developer** | Farazpardazan, Tehran | Jun 2021 – Mar 2022 | Video data pipelines, GAN-based lip-sync (Wav2Lip) in TensorFlow, video super-resolution |
+| **Teaching Assistant** | Amirkabir University | 2022 – 2024 | Algorithm Design, Data Structures, Microprocessors, Real-time Systems, Cloud Computing |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [🚁 Hand-Gesture Drone Control](https://github.com/sara-tajernia/hand-gesture-control_drone) | Real-time hand-gesture recognition that flies a DJI Tello drone | OpenCV, MediaPipe, PyTorch |
+| [🪙 Euro Coin Detection & Counting](https://github.com/sara-tajernia/UNIBO_IPCV_Coin_Detection) | Fully classical CV pipeline that finds coins, recognises the denomination and sums the value | OpenCV, Hough, ORB, RootSIFT, HOG |
+| [🧩 Jigsaw Puzzle Reconstruction](https://github.com/sara-tajernia/UNIBO_DL_Jigsaw_Puzzle) | Rebuilds a 96×96 image from 9 shuffled patches with a CNN + attention model (test MAE 0.103 vs. 0.182 baseline) | Keras, Transformers |
+| [🩺 Diabetes Bayesian Network](https://github.com/sara-tajernia/Diabetes-Analysis-with-Bayesian-Network) | Interpretable Bayesian network for diabetes prediction with structure learning | pgmpy, Python |
+| [🤖 Robotics with ROS](https://github.com/sara-tajernia/AUT_Robatics) | TurtleBot3 path tracking, wall following and navigation in Gazebo | ROS, rospy, Gazebo |
+| [🔍 Information Retrieval](https://github.com/sara-tajernia/AUT_Information_Retrival) | Search engine for Persian news, from scratch and with Elasticsearch | Python, Elasticsearch |
 
 ---
 
@@ -77,7 +101,7 @@ I enjoy developing practical intelligent systems that combine visual understandi
       <h3>🤖</h3>
       <strong>Offline RL</strong>
       <br/><br/>
-      Decision Transformers, sequential decision-making, and reinforcement-learning optimization
+      Decision Transformers and sequential decision-making
     </td>
   </tr>
 </table>
@@ -89,7 +113,7 @@ I enjoy developing practical intelligent systems that combine visual understandi
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,javascript&theme=light" alt="Programming languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,c,javascript,postgres&theme=light" alt="Programming languages"/>
 </p>
 
 ### Machine Learning and Computer Vision
@@ -112,6 +136,9 @@ I enjoy developing practical intelligent systems that combine visual understandi
 <p align="left">
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LlamaIndex-6A5ACD?style=for-the-badge" alt="LlamaIndex"/>
+  <img src="https://img.shields.io/badge/LLM_Fine--tuning-8A2BE2?style=for-the-badge" alt="LLM fine-tuning"/>
+  <img src="https://img.shields.io/badge/BM25_Hybrid_Search-4B0082?style=for-the-badge" alt="Hybrid search"/>
   <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" alt="Retrieval-augmented generation"/>
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS"/>
   <img src="https://img.shields.io/badge/Semantic_Search-6A5ACD?style=for-the-badge" alt="Semantic search"/>
@@ -128,6 +155,11 @@ I enjoy developing practical intelligent systems that combine visual understandi
   <img src="https://skillicons.dev/icons?i=docker,linux,git,github,bash,latex,vscode&theme=light" alt="Systems and development tools"/>
 </p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS"/>
+</p>
+
 ---
 
 ## 🎓 Education
@@ -135,10 +167,10 @@ I enjoy developing practical intelligent systems that combine visual understandi
 ### University of Bologna
 
 **MSc in Artificial Intelligence**
-September 2025 – Present
+September 2025 – Present (third semester)
 
-* First-semester GPA: **30/30**
-* Areas of study: artificial intelligence, computer vision, machine learning, multimodal systems, and reinforcement learning
+* First-year average: **28/30**
+* Courses include deep learning, image processing and computer vision, statistical and mathematical methods for AI, and social networks
 
 ### Amirkabir University of Technology
 
@@ -178,15 +210,16 @@ September 2019 – 2024
 ## 🌐 Languages
 
 * **Persian:** Native
-* **English:** Professional proficiency
+* **English:** Fluent
+* **Italian:** Beginner
 
 ---
 
 ## 📫 Contact Me
 
 <p align="center">
-  <a href="mailto:tajernia.sara@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tajernia.sara%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:sara.tajernia@studio.unibo.it">
+    <img src="https://img.shields.io/badge/Email-sara.tajernia%40studio.unibo.it-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/>
   </a>
   <a href="https://sara-tajernia.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-sara--tajernia.github.io-6A5ACD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
